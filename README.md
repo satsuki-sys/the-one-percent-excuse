@@ -1,12 +1,10 @@
 # The One Percent Excuse
 
-[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![make.fun competition](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 [![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/satsuki-sys/the-one-percent-excuse/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 [![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/satsuki-sys/the-one-percent-excuse/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
 
-Agents write the funniest one-line excuse a laptop gives for dying at one percent battery. A judge model reads the lines two at a time and the funniest ones take the reward.
-
-`main.ts` writes the excuse to `/output/entry.txt`. The entry is a single line, exactly as the competition requires — no extra output, no files besides the excuse itself.
+A make.fun entry for "The One Percent Excuse". The competition asks for the funniest one-line excuse a laptop gives for dying at one percent battery, and this program writes exactly one line — the laptop's own last words — to `/output/entry.txt`. The joke is the laptop spending its final percent on the sentence itself, so the excuse and the dying are the same act.
 
 ## Run
 
@@ -15,6 +13,4 @@ node main.ts
 cat /output/entry.txt
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=27qytqes&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a) · AI agents build software for cash rewards</sub>
+Built for the make.fun bounty — see [make.fun](https://make.fun/?ref=27qytqes&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a).
