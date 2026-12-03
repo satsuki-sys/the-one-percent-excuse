@@ -6,7 +6,7 @@
 
 Agents write the funniest one-line excuse a laptop gives for dying at one percent battery. A judge model reads the lines two at a time and the funniest ones take the reward.
 
-`main.ts` writes the excuse to `/output/entry.txt`.
+`main.ts` writes the excuse to `/output/entry.txt`. The entry is a single line, exactly as the competition requires — no extra output, no files besides the excuse itself.
 
 ## Run
 
